@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kaarya Technologies | Website and Mobile App Development</title>
+<meta name="description" content="Kaarya Technologies builds modern websites, web apps and Android, iOS and cross-platform mobile applications for businesses in India and worldwide.">
+<meta name="theme-color" content="#0f1b3d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--tint:#d4e0ff;--surf:#fff;--text:#0f1b3d;--muted:#46517a;--line:#c9d0ea;--brand:#2f3fd8;--brand-t:#fff;--sun:#f5a524;--teal:#0e9f8e;--hero:#0f1b3d;--hero-t:#f2f4ff;--hero-m:#b4bde0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1126;--tint:#0e1733;--surf:#121b38;--text:#eef1ff;--muted:#9eaad0;--line:#243055;--brand:#7c8bff;--brand-t:#0a1126;--hero:#070c1d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1126;--tint:#0e1733;--surf:#121b38;--text:#eef1ff;--muted:#9eaad0;--line:#243055;--brand:#7c8bff;--brand-t:#0a1126;--hero:#070c1d;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4vw,2.9rem)}h3{font-size:1.2rem;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:92px 0}
+.lead{color:var(--muted);max-width:60ch;margin-top:14px}
+.head{margin-bottom:44px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;min-height:48px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--sun);color:#1a1200}
+.btn-g{border-color:#ffffff55;color:var(--hero-t);background:transparent}
+.btn-b{background:var(--brand);color:var(--brand-t)}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:blur(10px);padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:30}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font:800 1.35rem "Bricolage Grotesque",sans-serif;color:var(--hero-t);text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--sun),#ff7a59);display:grid;place-items:center;color:#1a1200;font-style:normal}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:var(--hero-m);text-decoration:none;font-weight:500;font-size:.97rem}
+.links a:hover{color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem;min-width:48px;min-height:48px;cursor:pointer}
+.tg{background:none;border:1px solid #ffffff44;color:var(--hero-t);border-radius:10px;min-width:44px;min-height:44px;font-size:1.1rem;cursor:pointer}
+.hero{background:radial-gradient(900px 500px at 85% 10%,#2f3fd855,transparent),var(--hero);color:var(--hero-t);padding:80px 0 100px;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.3rem);font-weight:800}
+.hero p.sub{color:var(--hero-m);font-size:1.2rem;margin:22px 0 32px;max-width:52ch}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.vis{position:relative;height:420px}
+.win{position:absolute;inset:20px 40px 40px 0;background:#0b1330;border:1px solid #2b3868;border-radius:16px;box-shadow:0 30px 60px #0006;overflow:hidden}
+.win .bar{display:flex;gap:6px;padding:12px;background:#141e45}.win .bar b{width:10px;height:10px;border-radius:50%;background:#ff6b6b}.win .bar b:nth-child(2){background:var(--sun)}.win .bar b:nth-child(3){background:#3ddc97}
+pre{margin:0;padding:16px;font:500 .82rem/1.7 ui-monospace,Menlo,Consolas,monospace;color:#c9d3ff;white-space:pre-wrap}
+pre em{font-style:normal;color:var(--sun)}pre u{text-decoration:none;color:#3ddc97}
+.phone{position:absolute;right:0;bottom:0;width:150px;height:290px;background:#fff;border-radius:26px;border:6px solid #1c2658;box-shadow:0 24px 50px #0008;padding:14px 10px;display:flex;flex-direction:column;gap:9px;animation:fl 5s ease-in-out infinite}
+.phone s{display:block;height:54px;border-radius:10px;background:linear-gradient(120deg,#2f3fd8,#7c8bff)}
+.phone s:nth-child(2){background:linear-gradient(120deg,var(--sun),#ff9d6b);height:34px}.phone s:nth-child(3){background:#e7eaf8;height:34px}.phone s:nth-child(4){background:#e7eaf8;height:34px}.phone s:nth-child(5){background:var(--teal);height:30px;margin-top:auto}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:color-mix(in srgb,var(--brand) 18%,transparent);margin-bottom:16px}
+.card p{color:var(--muted);font-size:.98rem;margin-top:8px}
+.card small{display:block;margin-top:12px;color:var(--teal);font-weight:700;font-size:.88rem}
+.svc{transition:border-color .2s}.svc:hover{border-color:var(--brand)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surf);color:var(--text);font:inherit;font-weight:500;cursor:pointer;min-height:44px}
+.tab[aria-selected="true"]{background:var(--brand);color:var(--brand-t);border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:11px 18px;border-radius:12px;background:var(--surf);border:1px solid var(--line);font-weight:500}
+.chip:hover{border-color:var(--sun)}
+#industries .card{background:var(--tint);border-color:transparent}
+.dark-band{background:var(--hero);color:var(--hero-t)}
+.dark-band .card{background:#ffffff0d;border-color:#ffffff1f}.dark-band .card p,.dark-band .lead{color:var(--hero-m)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(7,1fr);gap:0;position:relative}
+.step{padding:0 10px;text-align:center}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;margin:0 auto 14px;border-radius:50%;background:var(--sun);color:#1a1200;font-weight:800}
+.step h3{font-size:1rem}.step p{font-size:.88rem;color:var(--hero-m);margin-top:6px}
+.proj .thumb{height:150px;border-radius:12px;margin-bottom:16px;display:grid;place-items:center;font-size:2.4rem;color:#fff}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);margin:10px 6px 0 0;color:var(--muted)}
+.sample{background:#fff4d6;color:#6b4a00;border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:700}
+.note{background:var(--surf);border-left:4px solid var(--sun);padding:14px 18px;border-radius:8px;color:var(--muted);margin-bottom:28px;font-size:.95rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;min-height:48px}
+textarea{min-height:130px;resize:vertical}
+#msg{min-height:1.5em;font-weight:700;color:var(--teal)}
+.cgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.clist{display:grid;gap:14px;margin-top:24px}
+.clist a{display:flex;gap:12px;align-items:center;text-decoration:none;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surf);font-weight:500;overflow-wrap:anywhere}
+footer{background:var(--hero);color:var(--hero-m);padding:64px 0 28px;font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+footer h3{color:var(--hero-t);font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.legal{border-top:1px solid #ffffff22;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#privacy{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:28px;margin-top:40px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media (max-width:960px){.hgrid,.intro,.cgrid{grid-template-columns:1fr}.g3,.g4{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr;gap:28px}.fgrid{grid-template-columns:1fr 1fr}.vis{height:380px}.burger{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;background:var(--hero);padding:18px 22px 26px;gap:18px}.links.open{display:flex}}
+@media (max-width:720px){section{padding:64px 0}.burger{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;background:var(--hero);padding:18px 22px 26px;gap:18px}.links.open{display:flex}.g3,.g4,.g2,form,.fgrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.vis{height:340px}.win{inset:10px 30px 30px 0}.btn{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#top"><i>K</i>Kaarya Technologies</a>
+<button class="burger" id="bg" aria-label="Open menu" aria-expanded="false">☰</button>
+<div class="links" id="lk"><a href="#about">About</a><a href="#services">Services</a><a href="#tech">Technology</a><a href="#process">Process</a><a href="#portfolio">Portfolio</a><a href="#industries">Industries</a><a class="btn btn-p" style="padding:10px 18px;min-height:42px;color:#1a1200" href="#contact">Get a Free Consultation</a><button class="tg" id="th" aria-label="Switch between light and dark theme">◐</button></div>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap hgrid">
+<div>
+<h1>Turning Business Ideas Into Powerful Digital Solutions.</h1>
+<p class="sub">We build modern websites and powerful mobile applications that help businesses grow, connect, and succeed in the digital world.</p>
+<div class="ctas"><a class="btn btn-p" href="#contact">Get a Free Consultation</a><a class="btn btn-g" href="#services">Explore Our Services</a></div>
+</div>
+<div class="vis" role="img" aria-label="A website code editor and a mobile app screen">
+<div class="win"><div class="bar"><b></b><b></b><b></b></div>
+<pre><em>const</em> idea = <u>"your business"</u>;
+<em>const</em> team = <u>"Kaarya"</u>;
+
+<em>export function</em> launch() {
+  design(idea);
+  build({ web: <em>true</em>, mobile: <em>true</em> });
+  test(); deploy();
+  <em>return</em> growth;
+}</pre></div>
+<div class="phone" aria-hidden="true"><s></s><s></s><s></s><s></s><s></s></div>
+</div>
+</div></div>
+
+<section id="about"><div class="wrap intro">
+<div class="reveal"><h2>A technology partner for businesses of every size.</h2></div>
+<div class="reveal"><p>Kaarya Technologies is a website and mobile application development company founded by Tamanna Patel. We work with business owners, startups, entrepreneurs and established companies in India and internationally.</p>
+<p style="margin-top:14px"><b>Vision.</b> To be the dependable technology team that turns ideas into digital products people enjoy using.</p>
+<p style="margin-top:10px"><b>Mission.</b> Deliver reliable, scalable and well-designed websites and apps that solve real business problems.</p>
+<p style="margin-top:10px"><b>Commitment.</b> Clear communication, honest timelines and solutions shaped around your goals, not a generic template.</p></div>
+</div></section>
+
+<section id="services" style="background:var(--tint)"><div class="wrap">
+<div class="head reveal"><h2>Services built around your goals</h2><p class="lead">From a first business website to a custom software platform, we cover design, development and long-term support.</p></div>
+<div class="grid g3" id="sv"></div>
+</div></section>
+
+<section id="tech"><div class="wrap">
+<div class="head reveal"><h2>Technology we work with</h2><p class="lead">We choose the right tools for each project, with React, TypeScript and Tailwind CSS as our preferred frontend foundation.</p></div>
+<div class="tabs" role="tablist" id="tb"></div>
+<div class="chips" id="tc" role="tabpanel" aria-live="polite"></div>
+<div class="card" style="margin-top:28px"><h3>Mobile applications</h3><p>We develop native Android and iOS apps and cross-platform apps that share one codebase. Our focus is smooth performance, responsive interfaces, scalability and reliable everyday functionality. The framework is chosen after we understand your users, budget and timeline.</p></div>
+</div></section>
+
+<section class="dark-band" id="why"><div class="wrap">
+<div class="head reveal"><h2>Why businesses choose Kaarya</h2><p class="lead">We keep our promises practical and specific.</p></div>
+<div class="grid g4" id="wy"></div>
+</div></section>
+
+<section class="dark-band" id="process" style="padding-top:0"><div class="wrap">
+<div class="head reveal"><h2>Our development process</h2><p class="lead">A clear sequence, so you always know what happens next.</p></div>
+<div class="steps" id="st"></div>
+</div></section>
+
+<section id="portfolio" style="background:var(--tint)"><div class="wrap">
+<div class="head reveal"><h2>Portfolio</h2></div>
+<p class="note">These are <b>in-house demo projects</b> designed by the Kaarya Technologies team to show our design and development approach. Client case studies will be added here as soon as they are ready to share.</p>
+<div class="grid g3" id="pf"></div>
+</div></section>
+
+<section id="industries" style="background:var(--bg)"><div class="wrap">
+<div class="head reveal"><h2>Industries we can serve</h2><p class="lead">Every sector has its own customers and workflows. We design around them.</p></div>
+<div class="grid g4" id="in"></div>
+</div></section>
+
+<section id="contact"><div class="wrap cgrid">
+<div><h2>Tell us about your project</h2><p class="lead">Share a few details and we will get back to you about the next steps. Your first consultation is free.</p>
+<div class="clist">
+<a href="tel:+917802080078">📞 +91 7802080078</a>
+<a href="mailto:kaaryatechnologies@gmail.com">✉️ kaaryatechnologies@gmail.com</a>
+<a href="https://wa.me/917802080078?text=Hello%20Kaarya%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></div></div>
+<form class="card" id="fm" novalidate>
+<div><label for="n">Name *</label><input id="n" required autocomplete="name"></div>
+<div><label for="e">Email *</label><input id="e" type="email" required autocomplete="email"></div>
+<div><label for="p">Phone number</label><input id="p" type="tel" autocomplete="tel"></div>
+<div><label for="b">Business name</label><input id="b" autocomplete="organization"></div>
+<div><label for="s">Required service *</label><select id="s" required><option value="">Select a service</option></select></div>
+<div><label for="bu">Budget range</label><select id="bu"><option>Not sure yet</option><option>Under ₹50,000</option><option>₹50,000 – ₹2,00,000</option><option>₹2,00,000 – ₹5,00,000</option><option>Above ₹5,00,000</option><option>International budget (USD)</option></select></div>
+<div class="full"><label for="d">Project description *</label><textarea id="d" required></textarea></div>
+<div class="full"><button class="btn btn-b" type="submit">Send inquiry</button> <p id="msg" role="status"></p><p style="color:var(--muted);font-size:.85rem">Sending opens your email app with the inquiry filled in, addressed to Kaarya Technologies.</p></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="#top"><i>K</i>Kaarya Technologies</a><p style="margin-top:14px">Website and mobile application development for businesses in India and worldwide. Founded by Tamanna Patel.</p></div>
+<div><h3>Navigate</h3><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h3>Services</h3><ul><li>Website development</li><li>Mobile apps</li><li>UI/UX design</li><li>Custom software</li></ul></div>
+<div><h3>Contact</h3><ul><li><a href="tel:+917802080078">+91 7802080078</a></li><li><a href="mailto:kaaryatechnologies@gmail.com">kaaryatechnologies@gmail.com</a></li><li>LinkedIn (coming soon)</li><li>Instagram (coming soon)</li></ul></div>
+</div>
+<div id="privacy" hidden style="color:var(--text)"><h3>Privacy policy</h3><p style="margin-top:10px;color:var(--muted)">When you send an inquiry, we use the details you provide only to respond to your request and discuss your project. We do not sell your information. To ask for your details to be corrected or deleted, email kaaryatechnologies@gmail.com. This summary will be replaced by a full policy before launch.</p></div>
+<div class="legal"><span>© 2026 Kaarya Technologies. All rights reserved.</span><a href="#privacy" id="pv">Privacy policy</a></div>
+</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const S=[["🌐","Custom Website Development","Unique websites designed from scratch around your brand.","Stands out from templates"],
+["🏢","Business Website Development","Professional company sites that build trust and bring in inquiries.","Credible first impression"],
+["🛒","E-commerce Website Development","Online stores with catalogues, carts and payment integration.","Sell around the clock"],
+["⚙️","Web Application Development","Dashboards, portals and tools that run in the browser.","Streamline operations"],
+["🤖","Android Application Development","Fast, reliable apps for the Android ecosystem.","Reach Android users"],
+["🍎","iOS Application Development","Polished apps that feel at home on iPhone and iPad.","Smooth native feel"],
+["📱","Cross-Platform Mobile Applications","One codebase delivering apps for both major platforms.","Faster, cost-aware delivery"],
+["🎨","UI/UX Design","Research-led interfaces that are clear and easy to use.","Happier users"],
+["🔌","Backend Development and API Integration","Secure servers, databases and third-party integrations.","Reliable foundations"],
+["🛠️","Website Maintenance and Support","Updates, fixes, backups and performance monitoring.","Peace of mind"],
+["💡","Custom Software Development","Tailor-made software for your unique workflows.","Fits how you work"]];
+$("sv").innerHTML=S.map(s=>`<article class="card svc reveal"><div class="ic" aria-hidden="true">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p><small>${s[3]}</small></article>`).join("");
+const T={"Frontend & Web":["HTML","CSS","JavaScript","TypeScript","React.js","Angular","Vue.js","Svelte","jQuery","Bootstrap","Tailwind CSS","Foundation","WebAssembly","Progressive Web Apps (PWA)"],
+"Backend Languages":["Node.js (JavaScript)","Python","Java","C#","PHP","Ruby","Go"],
+"Backend Frameworks":["Express.js","Django","Flask","Spring Boot","ASP.NET Core","Laravel","Ruby on Rails"],
+"APIs & Communication":["REST API","GraphQL","SOAP","WebSockets"]};
+const tb=$("tb");let first=true;
+Object.keys(T).forEach(k=>{const b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.textContent=k;b.onclick=()=>show(k);tb.appendChild(b)});
+function show(k){[...tb.children].forEach(b=>b.setAttribute("aria-selected",b.textContent===k));$("tc").innerHTML=T[k].map(x=>`<span class="chip">${x}</span>`).join("")}
+show("Frontend & Web");
+const W=[["Business-focused","We start from your goals and customers, not from technology."],["Customized solutions","Built to fit your brand and workflow."],["Modern technologies","Current tools chosen for longevity."],["Responsive design","Works across phones, tablets and desktops."],["Performance optimization","Fast loading and efficient code."],["Scalable architecture","Ready to grow when your business does."],["Transparent communication","Clear updates and honest timelines."],["Ongoing support","We stay available after launch."]];
+$("wy").innerHTML=W.map(w=>`<div class="card reveal"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join("");
+const P=[["Understanding Business Requirements","Goals, users and scope."],["Planning and Strategy","Roadmap, features and tech choices."],["UI/UX Design","Wireframes and visual design."],["Development","Clean, tested, maintainable code."],["Testing and Quality Assurance","Devices, browsers and edge cases."],["Deployment","Safe, monitored launch."],["Maintenance and Support","Updates and help as you grow."]];
+$("st").innerHTML=P.map(p=>`<div class="step reveal"><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join("");
+const J=[["🍽️","Restaurant ordering app","Menu browsing, table booking and online ordering concept.",["React","Node.js","PWA"],"linear-gradient(135deg,#ff7a59,#f5a524)"],
+["🛍️","Boutique online store","Catalogue, cart and checkout flow concept for a retail brand.",["TypeScript","Tailwind","REST API"],"linear-gradient(135deg,#2f3fd8,#7c8bff)"],
+["🏥","Clinic appointment platform","Appointment booking and patient reminders for clinics and hospitals.",["React Native","Django","GraphQL"],"linear-gradient(135deg,#0e9f8e,#3ddc97)"]];
+$("pf").innerHTML=J.map(j=>`<article class="card proj reveal"><div class="thumb" style="background:${j[4]}" aria-hidden="true">${j[0]}</div><span class="sample">In-house demo</span><h3 style="margin-top:12px">${j[1]}</h3><p>${j[2]}</p><div>${j[3].map(t=>`<span class="tag">${t}</span>`).join("")}</div><p><a href="#contact" style="font-weight:700;color:var(--brand)">Discuss a similar project</a></p></article>`).join("");
+const I=[["🏪","Retail","Online stores and inventory-friendly apps."],["🍴","Restaurants","Ordering, booking and menu sites."],["⚕️","Healthcare","Appointments and patient-friendly portals."],["🎓","Education","Learning platforms and admission sites."],["🏠","Real estate","Listings, search and lead capture."],["💳","Finance","Secure dashboards and client portals."],["🚀","Startups","MVPs built to launch and iterate."],["🌍","Other industries","Tell us your needs and we will shape a solution."]];
+$("in").innerHTML=I.map(i=>`<div class="card reveal"><div class="ic" aria-hidden="true">${i[0]}</div><h3>${i[1]}</h3><p>${i[2]}</p></div>`).join("");
+$("s").insertAdjacentHTML("beforeend",S.map(s=>`<option>${s[1]}</option>`).join(""));
+$("fm").addEventListener("submit",e=>{e.preventDefault();const g=x=>$(x).value.trim();
+if(!g("n")||!/^\S+@\S+\.\S+$/.test(g("e"))||!g("s")||!g("d")){$("msg").style.color="#d64545";$("msg").textContent="Please fill in name, a valid email, service and project description.";return}
+const body=`Name: ${g("n")}\nEmail: ${g("e")}\nPhone: ${g("p")}\nBusiness: ${g("b")}\nService: ${g("s")}\nBudget: ${g("bu")}\n\nProject:\n${g("d")}`;
+$("msg").style.color="";$("msg").textContent="Opening your email app to send the inquiry.";
+location.href="mailto:kaaryatechnologies@gmail.com?subject="+encodeURIComponent("Project inquiry: "+g("s"))+"&body="+encodeURIComponent(body)});
+$("bg").onclick=()=>{const o=$("lk").classList.toggle("open");$("bg").setAttribute("aria-expanded",o)};
+$("lk").addEventListener("click",e=>{if(e.target.tagName==="A"){$("lk").classList.remove("open")}});
+$("pv").onclick=()=>{$("privacy").hidden=false};
+$("th").onclick=()=>{const r=document.documentElement;r.dataset.theme=getComputedStyle(r).colorScheme==="dark"?"light":"dark"};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
